@@ -9,7 +9,7 @@
 
 import express from "express";
 import axios from "axios";
-import { validateString } from "../server.js";
+import { validateString } from "../utils/validation.js";
 import { callLLM, handleLLMError } from "../services/aiService.js";
 
 const router = express.Router();

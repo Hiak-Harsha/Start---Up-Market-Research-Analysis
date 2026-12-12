@@ -155,3 +155,9 @@ npm run preview
 - **Rate Limiting & Payload Bounds:** JSON body limit is capped at `50kb`; `/api/research` is limited to `10` requests/hour and `/api/chat` to `60` requests/hour per IP.
 - **Secrets Protection:** `.gitignore` excludes `.env`, `node_modules/`, and `dist/` so API keys remain local and are never committed.
 - **PDF Dependency Hardening:** Uses `jspdf@^4.2.1` to address upstream PDF/Acroform injection advisories (`CVE-2026-25755`, `CVE-2026-25940`).
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
